@@ -1,14 +1,16 @@
 package SRP;
 
+import LSP.Produto;
+
 public class Pedido {
 
     private String pagamento;
 
-    private String produto;
+    private Produto produto;
 
     private String cliente;
 
-    public Pedido(String pagamento, String produto, String cliente) {
+    public Pedido(String pagamento, Produto produto, String cliente) {
         this.pagamento = pagamento;
         this.produto = produto;
         this.cliente = cliente;
@@ -22,11 +24,11 @@ public class Pedido {
         this.pagamento = pagamento;
     }
 
-    public String getProduto() {
+    public Produto getProduto() {
         return produto;
     }
 
-    public void setProduto(String produto) {
+    public void setProduto(Produto produto) {
         this.produto = produto;
     }
 
