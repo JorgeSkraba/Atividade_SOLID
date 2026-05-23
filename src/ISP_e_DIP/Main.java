@@ -3,6 +3,13 @@ package ISP_e_DIP;
 public class Main {
     static void main(String[] args) {
         //ISP
+        Entrega entrega = new Entrega();
+        entrega.gerarEntrega();
+        entrega.gerarRelatorio();
+
+        Pedido pedido = new Pedido();
+        pedido.gerarPedido();
+        pedido.gerarRelatorio();
 
 
         //DIP
