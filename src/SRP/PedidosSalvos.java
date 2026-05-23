@@ -15,7 +15,9 @@ public class PedidosSalvos {
     }
 
     public void exibir (){
-        System.out.println(pedidos);
+        for (Pedido pedido : pedidos){
+            System.out.println("cliente: "+pedido.getCliente()+"    produto: "+pedido.getProduto().getNome()+"    pagamento: "+pedido.getPagamento());
+        }
     }
 
     public List<Pedido> getPedidos() {
